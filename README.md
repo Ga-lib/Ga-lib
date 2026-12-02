@@ -1,11 +1,15 @@
 # Hi, I'm Wakib Jahan Galib 👋
 
-**AI/ML & Full-Stack Engineer** from Dhaka, Bangladesh. I build LLM agents, RAG systems and deep-learning models, and ship them as real web and mobile apps.
+**Machine Learning & Full-Stack Engineer** from Dhaka, Bangladesh. I build LLM agents, RAG systems and deep-learning models, and ship them as real web and mobile apps.
 
+- 🎓 B.Sc. in Computer Science, **North South University** (2026). Thesis: fine-tuning XLM-RoBERTa for Bengali hate-speech detection (89.4% F1)
+- 💼 Freelance ML engineer and software developer since 2023, delivering ML, data and full-stack projects for clients in Bangladesh and abroad
 - 🤖 Currently building: multi-agent LLM systems with LangGraph, and AI tooling for Claude Code
 - 🧠 Interested in: LLM evaluation and guard-rails, time-series forecasting, computer vision, speech/audio ML
 - 🌐 Portfolio: [my-portfolio-wakib.vercel.app](https://my-portfolio-wakib.vercel.app)
+- 💼 LinkedIn: [wakib-jahan-galib](https://www.linkedin.com/in/wakib-jahan-galib-2263721b0)
 - 🐦 X/Twitter: [@GalibJahan](https://x.com/GalibJahan)
+- 📄 Résumé: [download CV](https://my-portfolio-wakib.vercel.app/WakibJahanGalib_CV.pdf)
 
 ---
 
@@ -22,11 +26,14 @@
 
 **AI / ML**
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Sentence--Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
@@ -38,6 +45,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
 **Frontend & Mobile**
@@ -56,6 +64,8 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
@@ -71,22 +81,28 @@
 | [**CVGenius**](https://github.com/Ga-lib/CV_Checking_Platform) · [demo](https://cv-checking-platform.vercel.app) | AI CV parsing, scoring and keyword-gap analysis | React, Express, Groq |
 | [**Oporajito**](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
 | [**KanaMind**](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | TypeScript, React, Vite |
-| [**Bengali Accent Classification**](https://github.com/Ga-lib/CSE499-Senior-Design-Project-) | Senior design project: speech-based accent classifier in a Flutter app | Flutter, Deep Learning |
+| [**Bengali Accent Classification**](https://github.com/Ga-lib/CSE499-Senior-Design-Project-) | Senior design project: classifies 39 Bangladeshi district accents from speech (85% accuracy, self-collected 9,000-clip dataset), served in a Flutter Web app | Python, Librosa, Flutter |
 
 ### 🔬 Machine Learning & Research
 
-- [Earthquake Forecasting Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) and [TCN magnitude prediction](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction): time-series deep learning on seismic data
-- [Web Attack Detection](https://github.com/Ga-lib/web-attack-detection-ml): multi-output classifier for 7 attack types
-- [Asthma Detection](https://github.com/Ga-lib/Asthma-Detection-System): respiratory disease detection from audio spectrograms
-- [Deshi Food Classification](https://github.com/Ga-lib/Deshi-Food-Classification-CNN): 60-class Bangladeshi food classifier with ConvNeXtTiny
-- [Hate Speech Detection](https://github.com/Ga-lib/Hate-Speech-Detection) · [Tesla Stock Forecasting (ARIMA vs LSTM)](https://github.com/Ga-lib/tesla-stock-price-forecasting) · [Boston Housing Prices](https://github.com/Ga-lib/Boston-Housing-Price-Prediction)
+| Project | Approach | Result |
+|---|---|---|
+| [Bengali Hate Speech Detection](https://github.com/Ga-lib/Hate-Speech-Detection) (thesis) | Fine-tuned XLM-RoBERTa on 30K Bengali samples with class-weighted loss | **89.33% acc · 89.41% F1** |
+| [Network Intrusion Detection](https://github.com/Ga-lib/web-attack-detection-ml) | Multi-output Random Forest on 1.52M traffic samples, 7 attack types | **99.28% acc** |
+| [Deshi Food Classification](https://github.com/Ga-lib/Deshi-Food-Classification-CNN) | ConvNeXt-Tiny fine-tuned end to end with augmentation | **97.95% test acc** |
+| [Respiratory Disease Detection](https://github.com/Ga-lib/Asthma-Detection-System) | ViT on log-Mel spectrograms, 5 classes | **89.71% val acc** |
+| [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Custom Transformer from scratch with geo-spatial embeddings | **MAE 0.31** |
+| [Tesla Stock Forecasting](https://github.com/Ga-lib/tesla-stock-price-forecasting) | LSTM vs ARIMA on 2,410 trading days | **66% lower RMSE** with LSTM |
+| [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) · [Boston Housing](https://github.com/Ga-lib/Boston-Housing-Price-Prediction) | Dilated causal TCN · scikit-learn regression pipelines | |
 
 ### ⚙️ Systems Programming
 
-- [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project): multithreaded HTTP server in C on Winsock
+- [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project): minimal HTTP server written in C on the Winsock API
 
 ---
 
 ## 📫 Get in touch
 
-Open to AI/ML engineering and full-stack roles and collaborations. Reach me through my [portfolio](https://my-portfolio-wakib.vercel.app) or [X](https://x.com/GalibJahan).
+Open to AI/ML engineering and full-stack roles and collaborations. Reach me on [LinkedIn](https://www.linkedin.com/in/wakib-jahan-galib-2263721b0) or through my [portfolio](https://my-portfolio-wakib.vercel.app).
+
+**Certifications:** Building Modern Python Applications on AWS (AWS) · Python for Data Science (IBM) · Introduction to Machine Learning (Coursera) · Introduction to Cybersecurity (Cisco)
