@@ -1,108 +1,141 @@
-# Hi, I'm Wakib Jahan Galib 👋
+<a href="https://my-portfolio-wakib.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Wakib Jahan Galib — Machine Learning & Full-Stack Engineer" src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-**Machine Learning & Full-Stack Engineer** from Dhaka, Bangladesh. I build LLM agents, RAG systems and deep-learning models, and ship them as real web and mobile apps.
+<p align="center">
+  <a href="https://my-portfolio-wakib.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/wakib-jahan-galib-2263721b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://my-portfolio-wakib.vercel.app/WakibJahanGalib_CV.pdf"><img src="https://img.shields.io/badge/Résumé-0891b2?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"></a>
+  <a href="https://stackoverflow.com/users/16361323/wakib-jahan-galib"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
+  <a href="https://x.com/GalibJahan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
 
-- 🎓 B.Sc. in Computer Science, **North South University** (2026). Thesis: fine-tuning XLM-RoBERTa for Bengali hate-speech detection (89.4% F1)
-- 💼 Freelance ML engineer and software developer since 2023, delivering ML, data and full-stack projects for clients in Bangladesh and abroad
-- 🤖 Currently building: multi-agent LLM systems with LangGraph, and AI tooling for Claude Code
-- 🧠 Interested in: LLM evaluation and guard-rails, time-series forecasting, computer vision, speech/audio ML
-- 🌐 Portfolio: [my-portfolio-wakib.vercel.app](https://my-portfolio-wakib.vercel.app)
-- 💼 LinkedIn: [wakib-jahan-galib](https://www.linkedin.com/in/wakib-jahan-galib-2263721b0)
-- 🐦 X/Twitter: [@GalibJahan](https://x.com/GalibJahan)
-- 📄 Résumé: [download CV](https://my-portfolio-wakib.vercel.app/WakibJahanGalib_CV.pdf)
+<p align="center">
+  <img src="https://img.shields.io/badge/status-open_to_ML_%26_full--stack_roles-22c55e?style=flat-square" alt="Open to ML and full-stack roles">
+  <img src="https://komarev.com/ghpvc/?username=Ga-lib&style=flat-square&color=7c3aed&label=profile+views" alt="Profile views">
+</p>
 
----
+## About
 
-## 🛠️ Tech Stack
+I turn ML research into software people can use: LLM agents with real guard-rails, RAG pipelines that run on free infrastructure, and deep-learning models wrapped in web and mobile apps.
 
-**Languages**
+|  |  |
+|---|---|
+| 🎓 **Education** | B.Sc. Computer Science, **North South University** ('26). Thesis: XLM-RoBERTa for Bengali hate-speech detection, **89.4% F1** |
+| 💼 **Experience** | Freelance ML engineer & developer since 2023: ML models, data pipelines and full-stack apps for clients in Bangladesh and abroad |
+| 🔭 **Building now** | Multi-agent LLM systems with LangGraph, and AI developer tooling for Claude Code |
+| 🧠 **Interests** | LLM evaluation, RAG, time-series forecasting, computer vision, speech & audio ML |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+## Flagship projects
 
-**AI / ML**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+### [🤖 Multi-Agent AI Software Engineer](https://github.com/Ga-lib/ai-software-engineer)
+Six specialised agents (planner, researcher, coder, reviewer, tester, documenter) turn one sentence into tested, documented code.
 
-**Backend**
+`LangGraph` `Python` `Groq` `Docker` · [**Live demo →**](https://ai-software-engineer-le4i.onrender.com)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Frontend & Mobile**
+### [📝 Job Application Copilot](https://github.com/Ga-lib/job-application-copilot)
+Scores a CV against a job, suggests fixes and writes a cover letter. Pydantic-validated output, honesty checks, an LLM-judge eval suite and CI.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+`Python` `Pydantic` `Streamlit` `GitHub Actions` · [**Live demo →**](https://job-application-copilot-sf86ffmrusr7uusoctmbn2.streamlit.app/)
 
-**DevOps & Tools**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### [📚 DocuMind RAG](https://github.com/Ga-lib/Documind-RAG)
+Production-style document Q&A: chunking, embeddings, vector search and grounded answers, fully containerised on free tiers.
 
----
+`FastAPI` `ChromaDB` `Sentence-Transformers` `Docker`
 
-## 🚀 Featured Projects
+</td>
+<td width="50%" valign="top">
 
-| Project | What it does | Stack |
+### [📄 CVGenius](https://github.com/Ga-lib/CV_Checking_Platform)
+AI résumé checker: parses CVs, scores them and finds the skills missing for a target role. Ranks many CVs at once for recruiters.
+
+`React` `Express` `Groq` · [**Live demo →**](https://cv-checking-platform.vercel.app)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b> — full-stack, mobile and tooling</summary>
+<br>
+
+| Project | What it is | Stack |
 |---|---|---|
-| [**Multi-Agent AI Software Engineer**](https://github.com/Ga-lib/ai-software-engineer) · [demo](https://ai-software-engineer-le4i.onrender.com) | Six AI agents plan, research, code, review, test and document a request end to end | LangGraph, Python, Groq, Docker |
-| [**Job Application Copilot**](https://github.com/Ga-lib/job-application-copilot) · [demo](https://job-application-copilot-sf86ffmrusr7uusoctmbn2.streamlit.app/) | LLM agent that scores a CV against a job, suggests fixes and writes a cover letter, with validated output and an eval suite | Python, Pydantic, Streamlit, CI |
-| [**DocuMind RAG**](https://github.com/Ga-lib/Documind-RAG) | Production-style document Q&A with retrieval-augmented generation | FastAPI, ChromaDB, Sentence-Transformers, Docker |
-| [**UX QA Autopilot**](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
-| [**CVGenius**](https://github.com/Ga-lib/CV_Checking_Platform) · [demo](https://cv-checking-platform.vercel.app) | AI CV parsing, scoring and keyword-gap analysis | React, Express, Groq |
-| [**Oporajito**](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
-| [**KanaMind**](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | TypeScript, React, Vite |
-| [**Bengali Accent Classification**](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design project: classifies 39 Bangladeshi district accents from speech (85% accuracy, self-collected 9,000-clip dataset), served in a Flutter Web app | Python, Librosa, Flutter |
+| [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
+| [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://restaurant-ordering-system-sand.vercel.app) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
+| [Oporajito](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
+| [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
+| [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy, served in Flutter Web | Python, Librosa, Flutter |
+| [Multi-Cloud Storage Bot](https://github.com/Ga-lib/Storage-System-Telegram-Bot) | Pools Google Drive and Dropbox accounts behind a Telegram bot and CLI | Python, OAuth 2.0, async |
+| [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project) | Minimal HTTP server in C on the Winsock API | C |
 
-### 🔬 Machine Learning & Research
+</details>
+
+## ML results
+
+Numbers are taken from the saved outputs in each repo's notebook.
 
 | Project | Approach | Result |
 |---|---|---|
-| [Bengali Hate Speech Detection](https://github.com/Ga-lib/Hate-Speech-Detection) (thesis) | Fine-tuned XLM-RoBERTa on 30K Bengali samples with class-weighted loss | **89.33% acc · 89.41% F1** |
-| [Network Intrusion Detection](https://github.com/Ga-lib/web-attack-detection-ml) | Multi-output Random Forest on 1.52M traffic samples, 7 attack types | **99.28% acc** |
+| [Bengali Hate Speech Detection](https://github.com/Ga-lib/Hate-Speech-Detection) · *thesis* | Fine-tuned XLM-RoBERTa, class-weighted loss | **89.33% acc · 89.41% F1** |
+| [Network Intrusion Detection](https://github.com/Ga-lib/web-attack-detection-ml) | Multi-output Random Forest, 1.52M samples, 7 attack types | **99.28% acc** |
 | [Deshi Food Classification](https://github.com/Ga-lib/Deshi-Food-Classification-CNN) | ConvNeXt-Tiny fine-tuned end to end with augmentation | **97.95% test acc** |
-| [Respiratory Disease Detection](https://github.com/Ga-lib/Asthma-Detection-System) | ViT on log-Mel spectrograms, 5 classes | **89.71% val acc** |
-| [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Custom Transformer from scratch with geo-spatial embeddings | **MAE 0.31 · RMSE 0.41** |
+| [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Transformer built from scratch in PyTorch | **MAE 0.31 · RMSE 0.41** |
+| [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) | Dilated causal temporal convolutions | **MAE 0.85 · RMSE 0.94** |
 | [Tesla Stock Forecasting](https://github.com/Ga-lib/tesla-stock-price-forecasting) | ARIMA vs LSTM, rolling one-step forecasts | **ARIMA won:** RMSE 7.14 vs 10.28 |
-| [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) · [Boston Housing](https://github.com/Ga-lib/Boston-Housing-Price-Prediction) | Dilated causal TCN · scikit-learn regression pipelines | |
 
-### ⚙️ Systems Programming
+## Toolbox
 
-- [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project): minimal HTTP server written in C on the Winsock API
+| | |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **LLMs & agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) |
+| **ML & data** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
+| **Frontend & mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Ship & operate** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) |
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub stats: contributions, streaks, repos and top languages" src="assets/stats-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ga-lib/Ga-lib/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Ga-lib/Ga-lib/output/snake-light.svg" width="100%">
+</picture>
+
+<sub>Cards are generated daily by a GitHub Action in this repo ([`scripts/`](scripts)), so they never depend on a third-party stats server.</sub>
+
+## Certifications
+
+<p>
+  <a href="https://www.coursera.org/account/accomplishments/verify/T29TE8HTXH9G"><img src="https://img.shields.io/badge/AWS-Building_Modern_Python_Apps_on_AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="Building Modern Python Applications on AWS"></a>
+  <a href="https://www.credly.com/badges/d818c6f1-23ed-4df7-81aa-76ef6d5e554d"><img src="https://img.shields.io/badge/IBM-Python_for_Data_Science-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM Python for Data Science"></a>
+  <a href="https://www.coursera.org/account/accomplishments/verify/U2N8AUNJNPP5"><img src="https://img.shields.io/badge/Coursera-Intro_to_Machine_Learning-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Introduction to Machine Learning"></a>
+  <a href="https://www.credly.com/badges/4c82ae44-6aee-4487-9e49-0786b0ed4ed6"><img src="https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Introduction to Cybersecurity"></a>
+</p>
 
 ---
 
-## 📫 Get in touch
-
-Open to AI/ML engineering and full-stack roles and collaborations. Reach me on [LinkedIn](https://www.linkedin.com/in/wakib-jahan-galib-2263721b0) or through my [portfolio](https://my-portfolio-wakib.vercel.app).
-
-**Certifications:** Building Modern Python Applications on AWS (AWS) · Python for Data Science (IBM) · Introduction to Machine Learning (Coursera) · Introduction to Cybersecurity (Cisco)
+<p align="center">
+  Open to <b>AI/ML engineering</b> and <b>full-stack</b> roles and collaborations.<br>
+  The fastest way to reach me is <a href="https://www.linkedin.com/in/wakib-jahan-galib-2263721b0">LinkedIn</a>.
+</p>
