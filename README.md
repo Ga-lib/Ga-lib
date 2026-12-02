@@ -81,7 +81,7 @@
 | [**CVGenius**](https://github.com/Ga-lib/CV_Checking_Platform) · [demo](https://cv-checking-platform.vercel.app) | AI CV parsing, scoring and keyword-gap analysis | React, Express, Groq |
 | [**Oporajito**](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
 | [**KanaMind**](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | TypeScript, React, Vite |
-| [**Bengali Accent Classification**](https://github.com/Ga-lib/CSE499-Senior-Design-Project-) | Senior design project: classifies 39 Bangladeshi district accents from speech (85% accuracy, self-collected 9,000-clip dataset), served in a Flutter Web app | Python, Librosa, Flutter |
+| [**Bengali Accent Classification**](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design project: classifies 39 Bangladeshi district accents from speech (85% accuracy, self-collected 9,000-clip dataset), served in a Flutter Web app | Python, Librosa, Flutter |
 
 ### 🔬 Machine Learning & Research
 
