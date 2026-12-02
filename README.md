@@ -91,8 +91,8 @@
 | [Network Intrusion Detection](https://github.com/Ga-lib/web-attack-detection-ml) | Multi-output Random Forest on 1.52M traffic samples, 7 attack types | **99.28% acc** |
 | [Deshi Food Classification](https://github.com/Ga-lib/Deshi-Food-Classification-CNN) | ConvNeXt-Tiny fine-tuned end to end with augmentation | **97.95% test acc** |
 | [Respiratory Disease Detection](https://github.com/Ga-lib/Asthma-Detection-System) | ViT on log-Mel spectrograms, 5 classes | **89.71% val acc** |
-| [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Custom Transformer from scratch with geo-spatial embeddings | **MAE 0.31** |
-| [Tesla Stock Forecasting](https://github.com/Ga-lib/tesla-stock-price-forecasting) | LSTM vs ARIMA on 2,410 trading days | **66% lower RMSE** with LSTM |
+| [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Custom Transformer from scratch with geo-spatial embeddings | **MAE 0.31 · RMSE 0.41** |
+| [Tesla Stock Forecasting](https://github.com/Ga-lib/tesla-stock-price-forecasting) | ARIMA vs LSTM, rolling one-step forecasts | **ARIMA won:** RMSE 7.14 vs 10.28 |
 | [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) · [Boston Housing](https://github.com/Ga-lib/Boston-Housing-Price-Prediction) | Dilated causal TCN · scikit-learn regression pipelines | |
 
 ### ⚙️ Systems Programming
