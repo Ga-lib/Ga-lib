@@ -60,7 +60,7 @@ Audits HR policies with a planner and parallel sub-agents. Grounded citations, p
 ### [🚀 open-llm-serving](https://github.com/Ga-lib/open-llm-serving)
 Serving an open-weight model with vLLM and measuring it: a load-testing harness for TTFT, inter-token latency, throughput and goodput, with Prometheus + Grafana.
 
-Found the capacity knee at **4 users** · prefix caching: TTFT **2.7× faster**, p99 ITL **2.1 s → 0.16 s**
+Found the capacity knee at **4 users** · prefix caching: TTFT **2.7× faster**, p99 ITL **2.1 s → 0.16 s** · on 2× T4: AWQ **2.2×** faster decoding, tensor parallel **1.9×** peak throughput
 
 `vLLM` `Prometheus` `Grafana` `Docker Compose`
 
