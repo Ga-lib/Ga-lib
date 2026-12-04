@@ -37,7 +37,7 @@ Three connected systems on one domain, the Bangladesh Labour Act. The agent uses
 <tr>
 <td width="33%" valign="top">
 
-### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag)
+### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag) · [▶ live demo](https://bd-labour-law-rag.onrender.com)
 Cited answers from a 144-page Act: structure-aware chunking, hybrid BM25 + dense retrieval with RRF and reranking, citations validated in code.
 
 **0.96** answer correctness · **1.00** faithfulness · MRR **0.75 → 0.90** from chunking · **6/6** out-of-scope questions refused
