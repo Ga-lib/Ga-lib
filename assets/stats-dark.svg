@@ -16,28 +16,28 @@
 <text class="h" x="36" y="46">ACTIVITY</text>
 <line x1="520" y1="32" x2="520" y2="218" stroke="#24314f"/>
 <text class="h" x="556" y="46">TOP LANGUAGES</text>
-<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">817</text><text class="l" x="36" y="128">contributions, all time</text></g>
-<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">803</text><text class="l" x="196" y="128">in the last year</text></g>
-<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">9 d</text><text class="l" x="356" y="128">current streak</text></g>
+<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">834</text><text class="l" x="36" y="128">contributions, all time</text></g>
+<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">820</text><text class="l" x="196" y="128">in the last year</text></g>
+<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">1 d</text><text class="l" x="356" y="128">current streak</text></g>
 <g class="fade" style="animation-delay:0.24s"><text class="v" x="36" y="190">9 d</text><text class="l" x="36" y="214">longest streak (1 yr)</text></g>
 <g class="fade" style="animation-delay:0.32s"><text class="v" x="196" y="190">32</text><text class="l" x="196" y="214">public repos</text></g>
-<g class="fade" style="animation-delay:0.40s"><text class="v" x="356" y="190">704</text><text class="l" x="356" y="214">commits, last year</text></g>
+<g class="fade" style="animation-delay:0.40s"><text class="v" x="356" y="190">721</text><text class="l" x="356" y="214">commits, last year</text></g>
 <text class="ln" x="556" y="83">Python</text>
 <rect x="700" y="72" width="220" height="10" rx="5" fill="#1b2540"/>
-<rect class="bar" style="animation-delay:0.0s" x="700" y="72" width="200.7" height="10" rx="5" fill="#3572A5"/>
-<text class="l" x="934" y="83">91.2%</text>
+<rect class="bar" style="animation-delay:0.0s" x="700" y="72" width="200.3" height="10" rx="5" fill="#3572A5"/>
+<text class="l" x="934" y="83">91.1%</text>
 <text class="ln" x="556" y="111">TypeScript</text>
 <rect x="700" y="100" width="220" height="10" rx="5" fill="#1b2540"/>
 <rect class="bar" style="animation-delay:0.1s" x="700" y="100" width="6.0" height="10" rx="5" fill="#3178c6"/>
 <text class="l" x="934" y="111">2.7%</text>
-<text class="ln" x="556" y="139">JavaScript</text>
+<text class="ln" x="556" y="139">C++</text>
 <rect x="700" y="128" width="220" height="10" rx="5" fill="#1b2540"/>
-<rect class="bar" style="animation-delay:0.2s" x="700" y="128" width="6.0" height="10" rx="5" fill="#f1e05a"/>
-<text class="l" x="934" y="139">1.9%</text>
-<text class="ln" x="556" y="167">C++</text>
+<rect class="bar" style="animation-delay:0.2s" x="700" y="128" width="6.0" height="10" rx="5" fill="#f34b7d"/>
+<text class="l" x="934" y="139">2.0%</text>
+<text class="ln" x="556" y="167">JavaScript</text>
 <rect x="700" y="156" width="220" height="10" rx="5" fill="#1b2540"/>
-<rect class="bar" style="animation-delay:0.3s" x="700" y="156" width="6.0" height="10" rx="5" fill="#f34b7d"/>
-<text class="l" x="934" y="167">1.8%</text>
+<rect class="bar" style="animation-delay:0.3s" x="700" y="156" width="6.0" height="10" rx="5" fill="#f1e05a"/>
+<text class="l" x="934" y="167">1.9%</text>
 <text class="ln" x="556" y="195">Dart</text>
 <rect x="700" y="184" width="220" height="10" rx="5" fill="#1b2540"/>
 <rect class="bar" style="animation-delay:0.4s" x="700" y="184" width="6.0" height="10" rx="5" fill="#00B4AB"/>
