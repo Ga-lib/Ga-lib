@@ -111,7 +111,7 @@
 <circle class="node" cx="1120" cy="50" r="8"/>
 <circle class="glow" style="animation-delay:-0.29s" cx="1120" cy="270" r="15"/>
 <circle class="node" cx="1120" cy="270" r="8"/>
-<text class="role" x="64" y="104">AI ENGINEER · ML &amp; FULL-STACK</text>
+<text class="role" x="64" y="104">MACHINE LEARNING &amp; FULL-STACK ENGINEER</text>
 <text class="name" x="62" y="164">Wakib Jahan Galib</text>
 <rect x="64" y="184" width="88" height="4" rx="2" fill="url(#ac)"/>
 <text class="tag" x="64" y="236" style="animation-delay:0.0s">&gt; Building multi-agent LLM systems<tspan class="cur">▍</tspan></text>
