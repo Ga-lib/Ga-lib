@@ -182,7 +182,7 @@ Numbers are taken from the saved outputs in each repo's notebook.
 | [Network Intrusion Detection](https://github.com/Ga-lib/web-attack-detection-ml) | Multi-output Random Forest, 1.52M samples, 7 attack types | **99.28% acc** |
 | [Deshi Food Classification](https://github.com/Ga-lib/Deshi-Food-Classification-CNN) | ConvNeXt-Tiny fine-tuned end to end with augmentation | **97.95% test acc** |
 | [Seismic Magnitude Transformer](https://github.com/Ga-lib/Earthquake-Forecasting-Transformer) | Transformer built from scratch in PyTorch | **MAE 0.31 · RMSE 0.41** |
-| [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) | Dilated causal temporal convolutions | **MAE 0.85 · RMSE 0.94** |
+| [Seismic TCN Forecaster](https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction) | Dilated causal temporal convolutions | MAE 0.85 · RMSE 0.94 *(training data)* |
 | [Tesla Stock Forecasting](https://github.com/Ga-lib/tesla-stock-price-forecasting) | ARIMA vs LSTM, rolling one-step forecasts | **ARIMA won:** RMSE 7.14 vs 10.28 |
 
 ## Toolbox
