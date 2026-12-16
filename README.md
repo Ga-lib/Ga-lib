@@ -160,6 +160,7 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 |---|---|---|
 | [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
 | [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://restaurant-ordering-system-sand.vercel.app) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
+| Visa Portal · [demo](https://visa-portal-zeta.vercel.app) · *client project, private code* | Student visa applications: document checklist, PDF uploads, admin review with audit log, row-level security | Next.js, Supabase, PostgreSQL |
 | [Oporajito](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
 | [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
 | [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy; Flutter app front end (model not yet connected) | Python, Librosa, Flutter |
