@@ -162,7 +162,7 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 | [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://restaurant-ordering-system-sand.vercel.app) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
 | [Oporajito](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
 | [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
-| [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy, served in Flutter Web | Python, Librosa, Flutter |
+| [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy; Flutter app front end (model not yet connected) | Python, Librosa, Flutter |
 | [Multi-Cloud Storage Bot](https://github.com/Ga-lib/Storage-System-Telegram-Bot) | Pools Google Drive and Dropbox accounts behind a Telegram bot and CLI | Python, OAuth 2.0, async |
 | [AI Data Analyst](https://github.com/Ga-lib/ai-data-analyst-platform) | Upload a CSV and six agents clean, chart and explain it, with a PDF report | FastAPI, LangGraph, React |
 | [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://bizpilot-web-mjyi.onrender.com) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, Supabase |
