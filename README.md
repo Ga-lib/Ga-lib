@@ -1,7 +1,7 @@
 <a href="https://my-portfolio-wakib.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Wakib Jahan Galib — Machine Learning & Full-Stack Engineer" src="assets/banner-light.svg" width="100%">
+    <img alt="Wakib Jahan Galib — AI Engineer: machine learning, LLM systems and full-stack" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-open_to_ML_%26_full--stack_roles-22c55e?style=flat-square" alt="Open to ML and full-stack roles">
+  <img src="https://img.shields.io/badge/status-open_to_AI%2FML%2C_Java_%26_full--stack_roles-22c55e?style=flat-square" alt="Open to AI/ML, Java and full-stack roles">
   <img src="https://komarev.com/ghpvc/?username=Ga-lib&style=flat-square&color=7c3aed&label=profile+views" alt="Profile views">
 </p>
 
@@ -24,7 +24,7 @@ I turn ML research into software people can use: LLM agents with real guard-rail
 
 |  |  |
 |---|---|
-| 🎓 **Education** | B.Sc. Computer Science, **North South University** ('26). Thesis: XLM-RoBERTa for Bengali hate-speech detection, **89.4% F1** |
+| 🎓 **Education** | B.Sc. Computer Science, **North South University** ('26). Thesis: XLM-RoBERTa for Bengali hate-speech detection, **89.41% F1** |
 | 💼 **Experience** | Freelance ML engineer & developer since 2023: ML models, data pipelines and full-stack apps for clients in Bangladesh and abroad |
 | 🔭 **Building now** | Production RAG, long-horizon agents and self-hosted LLM serving, each measured on a labelled evaluation in CI |
 | 🧠 **Interests** | LLM evaluation, RAG, time-series forecasting, computer vision, speech & audio ML |
@@ -68,6 +68,49 @@ Found the capacity knee at **4 users** · prefix caching: TTFT **2.7× faster**,
 </tr>
 </table>
 
+## Backend & systems: Java and C++
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [📡 FleetPulse](https://github.com/Ga-lib/fleetpulse)
+Multi-tenant device health and incident platform. Heartbeats and fault codes open incidents that escalate up an on-call ladder; each company sees only its own data.
+
+`Java 17` `Quarkus` `PostgreSQL` `Flyway` `JUnit 5` · [**Live demo →**](https://fleetpulse-vqne.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+### [🛡️ RiskLens](https://github.com/Ga-lib/risklens)
+Real-time transaction risk scoring: business rules plus an ML model return APPROVE / REVIEW / BLOCK with reasons in about 1 ms, with an analyst queue and append-only audit log.
+
+`Java 17` `Quarkus` `PostgreSQL` `Idempotency` `JUnit 5` · [**Live demo →**](https://risklens-67cu.onrender.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🎓 EnrollHub](https://github.com/Ga-lib/enrollhub)
+Course enrollment REST API and web app: seat limits, waitlists, prerequisites and timetable clashes, secured with Spring Security and JWT.
+
+`Spring Boot 3` `Spring Security` `JPA` `PostgreSQL` · [**Live demo →**](https://enrollhub.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+### [🗄️ ShardKV-CPP](https://github.com/Ga-lib/ShardKV-CPP)
+Distributed key-value store in C++20: write-ahead log, Raft replication, sharding, mTLS, and a benchmark with p50/p95/p99 latency.
+
+`C++20` `Raft` `CMake` `Prometheus metrics`
+
+</td>
+</tr>
+</table>
+
+Also: [**ArenaDesk**](https://github.com/Ga-lib/arenadesk), a Java Swing + MySQL desktop app for sports-venue bookings with 31 JUnit tests ([download](https://github.com/Ga-lib/arenadesk/releases/latest)).
+
 ## Flagship projects
 
 <table>
@@ -95,7 +138,7 @@ Scores a CV against a job, suggests fixes and writes a cover letter. Pydantic-va
 ### [📚 DocuMind RAG](https://github.com/Ga-lib/Documind-RAG)
 Production-style document Q&A: chunking, embeddings, vector search and grounded answers, fully containerised on free tiers.
 
-`FastAPI` `ChromaDB` `Sentence-Transformers` `Docker`
+`FastAPI` `pgvector` `Supabase` `FastEmbed` `Docker` · [**Live demo →**](https://documind-rag-vled.onrender.com)
 
 </td>
 <td width="50%" valign="top">
@@ -121,6 +164,10 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 | [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
 | [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy, served in Flutter Web | Python, Librosa, Flutter |
 | [Multi-Cloud Storage Bot](https://github.com/Ga-lib/Storage-System-Telegram-Bot) | Pools Google Drive and Dropbox accounts behind a Telegram bot and CLI | Python, OAuth 2.0, async |
+| [AI Data Analyst](https://github.com/Ga-lib/ai-data-analyst-platform) | Upload a CSV and six agents clean, chart and explain it, with a PDF report | FastAPI, LangGraph, React |
+| [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://bizpilot-web-mjyi.onrender.com) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, Supabase |
+| [Hybrid Search RAG](https://github.com/Ga-lib/hybrid-search-rag-internal-docs) | BM25 + vector search with rank fusion over internal docs, offline demo mode | Python |
+| [TravelNest](https://github.com/Ga-lib/TravelNest-flutter-app-travel-planner) | Flutter travel planner: accounts, search, saved places, settings, tested in CI | Flutter, Dart |
 | [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project) | Minimal HTTP server in C on the Winsock API | C |
 
 </details>
