@@ -16,9 +16,9 @@
 <text class="h" x="36" y="46">ACTIVITY</text>
 <line x1="520" y1="32" x2="520" y2="218" stroke="#24314f"/>
 <text class="h" x="556" y="46">TOP LANGUAGES</text>
-<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">1,505</text><text class="l" x="36" y="128">contributions, all time</text></g>
-<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">1,491</text><text class="l" x="196" y="128">in the last year</text></g>
-<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">2 d</text><text class="l" x="356" y="128">current streak</text></g>
+<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">1,537</text><text class="l" x="36" y="128">contributions, all time</text></g>
+<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">1,523</text><text class="l" x="196" y="128">in the last year</text></g>
+<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">3 d</text><text class="l" x="356" y="128">current streak</text></g>
 <g class="fade" style="animation-delay:0.24s"><text class="v" x="36" y="190">9 d</text><text class="l" x="36" y="214">longest streak (1 yr)</text></g>
 <g class="fade" style="animation-delay:0.32s"><text class="v" x="196" y="190">37</text><text class="l" x="196" y="214">public repos</text></g>
 <g class="fade" style="animation-delay:0.40s"><text class="v" x="356" y="190">1,380</text><text class="l" x="356" y="214">commits, last year</text></g>
