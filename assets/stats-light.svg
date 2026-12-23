@@ -16,34 +16,34 @@
 <text class="h" x="36" y="46">ACTIVITY</text>
 <line x1="520" y1="32" x2="520" y2="218" stroke="#c9d4e8"/>
 <text class="h" x="556" y="46">TOP LANGUAGES</text>
-<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">1,565</text><text class="l" x="36" y="128">contributions, all time</text></g>
-<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">1,551</text><text class="l" x="196" y="128">in the last year</text></g>
-<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">1 d</text><text class="l" x="356" y="128">current streak</text></g>
+<g class="fade" style="animation-delay:0.00s"><text class="v" x="36" y="104">1,698</text><text class="l" x="36" y="128">contributions, all time</text></g>
+<g class="fade" style="animation-delay:0.08s"><text class="v" x="196" y="104">1,684</text><text class="l" x="196" y="128">in the last year</text></g>
+<g class="fade" style="animation-delay:0.16s"><text class="v" x="356" y="104">2 d</text><text class="l" x="356" y="128">current streak</text></g>
 <g class="fade" style="animation-delay:0.24s"><text class="v" x="36" y="190">9 d</text><text class="l" x="36" y="214">longest streak (1 yr)</text></g>
-<g class="fade" style="animation-delay:0.32s"><text class="v" x="196" y="190">37</text><text class="l" x="196" y="214">public repos</text></g>
-<g class="fade" style="animation-delay:0.40s"><text class="v" x="356" y="190">1,408</text><text class="l" x="356" y="214">commits, last year</text></g>
+<g class="fade" style="animation-delay:0.32s"><text class="v" x="196" y="190">42</text><text class="l" x="196" y="214">public repos</text></g>
+<g class="fade" style="animation-delay:0.40s"><text class="v" x="356" y="190">1,512</text><text class="l" x="356" y="214">commits, last year</text></g>
 <text class="ln" x="556" y="83">Python</text>
 <rect x="700" y="72" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.0s" x="700" y="72" width="52.9" height="10" rx="5" fill="#3572A5"/>
-<text class="l" x="934" y="83">24.0%</text>
+<rect class="bar" style="animation-delay:0.0s" x="700" y="72" width="56.0" height="10" rx="5" fill="#3572A5"/>
+<text class="l" x="934" y="83">25.4%</text>
 <text class="ln" x="556" y="111">C++</text>
 <rect x="700" y="100" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.1s" x="700" y="100" width="50.3" height="10" rx="5" fill="#f34b7d"/>
-<text class="l" x="934" y="111">22.9%</text>
+<rect class="bar" style="animation-delay:0.1s" x="700" y="100" width="48.5" height="10" rx="5" fill="#f34b7d"/>
+<text class="l" x="934" y="111">22.1%</text>
 <text class="ln" x="556" y="139">TypeScript</text>
 <rect x="700" y="128" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.2s" x="700" y="128" width="39.3" height="10" rx="5" fill="#3178c6"/>
-<text class="l" x="934" y="139">17.9%</text>
+<rect class="bar" style="animation-delay:0.2s" x="700" y="128" width="40.3" height="10" rx="5" fill="#3178c6"/>
+<text class="l" x="934" y="139">18.3%</text>
 <text class="ln" x="556" y="167">Java</text>
 <rect x="700" y="156" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.3s" x="700" y="156" width="28.9" height="10" rx="5" fill="#b07219"/>
-<text class="l" x="934" y="167">13.2%</text>
+<rect class="bar" style="animation-delay:0.3s" x="700" y="156" width="27.9" height="10" rx="5" fill="#b07219"/>
+<text class="l" x="934" y="167">12.7%</text>
 <text class="ln" x="556" y="195">JavaScript</text>
 <rect x="700" y="184" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.4s" x="700" y="184" width="28.3" height="10" rx="5" fill="#f1e05a"/>
-<text class="l" x="934" y="195">12.9%</text>
+<rect class="bar" style="animation-delay:0.4s" x="700" y="184" width="27.5" height="10" rx="5" fill="#f1e05a"/>
+<text class="l" x="934" y="195">12.5%</text>
 <text class="ln" x="556" y="223">Dart</text>
 <rect x="700" y="212" width="220" height="10" rx="5" fill="#dde5f3"/>
-<rect class="bar" style="animation-delay:0.5s" x="700" y="212" width="20.3" height="10" rx="5" fill="#00B4AB"/>
-<text class="l" x="934" y="223">9.2%</text>
+<rect class="bar" style="animation-delay:0.5s" x="700" y="212" width="19.8" height="10" rx="5" fill="#00B4AB"/>
+<text class="l" x="934" y="223">9.0%</text>
 </svg>
