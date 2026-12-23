@@ -160,6 +160,34 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🛠️ CodePilot](https://github.com/Ga-lib/mini-code-agent)
+Coding agent for GitHub repositories. It reads the code, proposes edits as a diff, and opens a pull request only after a person approves.
+
+`Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Live app →**](https://codepilot-se23.onrender.com) *(password needed)*
+
+</td>
+<td width="50%" valign="top">
+
+### [🎙️ VoiceForge](https://github.com/Ga-lib/pipecat-voice-agent)
+Voice assistant in the browser. It answers in real time, and you can interrupt it while it speaks.
+
+`Python` `Pipecat` `Gemini Live` `WebSocket` `FastAPI` · [**Live app →**](https://voiceforge-qdk5.onrender.com) *(password needed)*
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [🖼️ PhotoMind](https://github.com/Ga-lib/photo-semantic-search)
+Private photo library you search by describing the picture. No tags or file names needed.
+
+`JavaScript` `Cloudflare Workers` `Workers AI` `Vectorize` · [**Live app →**](https://photomind-api.xahangalib19.workers.dev) *(password needed)*
+
+</td>
+</tr>
 </table>
 
 <details>
