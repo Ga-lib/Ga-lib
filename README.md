@@ -166,7 +166,7 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 ### [🛠️ CodePilot](https://github.com/Ga-lib/mini-code-agent)
 Coding agent for GitHub repositories. It reads the code, proposes edits as a diff, and opens a pull request only after a person approves.
 
-`Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Live app →**](https://codepilot-se23.onrender.com) *(password needed)*
+`Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Try the demo →**](https://codepilot-se23.onrender.com)
 
 </td>
 <td width="50%" valign="top">
@@ -174,7 +174,7 @@ Coding agent for GitHub repositories. It reads the code, proposes edits as a dif
 ### [🎙️ VoiceForge](https://github.com/Ga-lib/pipecat-voice-agent)
 Voice assistant in the browser. It answers in real time, and you can interrupt it while it speaks.
 
-`Python` `Pipecat` `Gemini Live` `WebSocket` `FastAPI` · [**Live app →**](https://voiceforge-qdk5.onrender.com) *(password needed)*
+`Python` `Pipecat` `Gemini Live` `WebSocket` `FastAPI` · [**Try the demo →**](https://voiceforge-qdk5.onrender.com)
 
 </td>
 </tr>
@@ -184,7 +184,7 @@ Voice assistant in the browser. It answers in real time, and you can interrupt i
 ### [🖼️ PhotoMind](https://github.com/Ga-lib/photo-semantic-search)
 Private photo library you search by describing the picture. No tags or file names needed.
 
-`JavaScript` `Cloudflare Workers` `Workers AI` `Vectorize` · [**Live app →**](https://photomind-api.xahangalib19.workers.dev) *(password needed)*
+`JavaScript` `Cloudflare Workers` `Workers AI` `Vectorize` · [**Try the demo →**](https://photomind-api.xahangalib19.workers.dev)
 
 </td>
 </tr>
