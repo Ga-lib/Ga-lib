@@ -115,6 +115,16 @@ Also: [**ArenaDesk**](https://github.com/Ga-lib/arenadesk), a Java Swing + MySQL
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### [🧾 Invoice Check](https://github.com/Ga-lib/invoice-checker)
+Compares a supplier bill with the purchase order and the delivery note, and sends doubtful bills to a person. The AI only reads the papers; fixed rules make every decision. On 100 made-up test bills: **55/55** planted mistakes caught, **0** clean bills stopped, measured in CI.
+
+`Python` `FastAPI` `PostgreSQL` `React` `Gemini` `Docker` · [**Live demo →**](https://invoice-check-kutc.onrender.com)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [🤖 Multi-Agent AI Software Engineer](https://github.com/Ga-lib/ai-software-engineer)
