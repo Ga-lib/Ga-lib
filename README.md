@@ -189,12 +189,20 @@ Voice assistant in the browser. It answers in real time, and you can interrupt i
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### [🖼️ PhotoMind](https://github.com/Ga-lib/photo-semantic-search)
 Private photo library you search by describing the picture. No tags or file names needed.
 
 `JavaScript` `Cloudflare Workers` `Workers AI` `Vectorize` · [**Try the demo →**](https://photomind-api.xahangalib19.workers.dev)
+
+</td>
+<td width="50%" valign="top">
+
+### [🔌 Tapwire](https://github.com/Ga-lib/tapwire)
+Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live, checks signatures, and replays or forwards them with retries.
+
+`TypeScript` `Hono` `React` `Cloudflare Workers` `Durable Objects` · [**Try it →**](https://tapwire.pages.dev)
 
 </td>
 </tr>
