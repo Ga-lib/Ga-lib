@@ -234,7 +234,7 @@ Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live
 
 | Project | What it is | Stack |
 |---|---|---|
-| [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) | Customer support agent: cited answers, order and refund checks, handoff to a person | React, TypeScript, Node.js, WebSocket |
+| [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) · [demo](https://supportpilot-agent.cloud.run) | Customer support agent: cited answers, order and refund checks, handoff to a person | React, TypeScript, Node.js, WebSocket |
 | [Adda](https://github.com/Ga-lib/adda-ai) | Bangla and English assistant that answers from your own files with page citations | FastAPI, React, TypeScript |
 | [Dooms Spell](https://github.com/Ga-lib/dooms-spell) | Design skill for AI assistants: web, UI, posters, logos and branding | Agent skill |
 | [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
