@@ -135,6 +135,16 @@ A complete SaaS product: an inbox for website forms, with teams, subscriptions, 
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### [🪑 Boithok](https://github.com/Ga-lib/realtime-collab-workspace)
+A real-time workspace, like a small Notion and Trello in one. People edit pages and move cards together, and offline edits merge when they reconnect. Comments, notifications and four roles enforced on the server. Tested with two real browsers in one workspace.
+
+`TypeScript` `React` `Yjs` `WebSocket` `Cloudflare Workers` `Durable Objects` · [**Try the demo →**](https://boithok.xahangalib19.workers.dev)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [🤖 Multi-Agent AI Software Engineer](https://github.com/Ga-lib/ai-software-engineer)
