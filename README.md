@@ -138,7 +138,7 @@ AI meeting workspace: turns a recording or transcript into decisions and owned t
 <td colspan="2" valign="top">
 
 ### [📮 Dakbox](https://github.com/Ga-lib/dakbox)
-A complete SaaS product: an inbox for website forms, with teams, subscriptions, usage limits, invoices, a public API and an admin dashboard. Messages over the monthly limit are held, not lost. Tested on PostgreSQL and in a real browser in CI; payments run in test mode.
+A complete SaaS product: an inbox for website forms, with teams, subscriptions, usage limits, invoices, phone notifications, a public API and an admin dashboard. Messages over the monthly limit are held, not lost. Tested on PostgreSQL and in a real browser in CI; payments run in test mode.
 
 `Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Playwright` · [**Try the demo →**](https://dakbox.onrender.com)
 
