@@ -128,7 +128,7 @@ Compares a supplier bill with the purchase order and the delivery note, and send
 <td colspan="2" valign="top">
 
 ### [🗣️ Afterword](https://github.com/Ga-lib/ai-meeting-workspace)
-AI meeting workspace: turns a transcript into decisions and owned tasks, each linked to the line where it was said, and answers questions with sources. Anything the transcript does not support is dropped. On 8 hand-labelled meetings: **14/15** tasks found, **0** invented, **5/5** unanswerable questions refused.
+AI meeting workspace: turns a recording or transcript into decisions and owned tasks, each linked to the line where it was said, and answers questions with sources. Anything the transcript does not support is dropped. On 8 hand-labelled meetings: **14/15** tasks found, **0** invented, **9/9** questions answered with the right source, **5/5** unanswerable questions refused.
 
 `TypeScript` `React` `Hono` `Cloudflare Workers` `D1` `Workers AI` `Playwright` · [**Try the demo →**](https://afterword.xahangalib19.workers.dev)
 
