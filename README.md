@@ -127,6 +127,16 @@ Compares a supplier bill with the purchase order and the delivery note, and send
 <tr>
 <td colspan="2" valign="top">
 
+### [🗣️ Afterword](https://github.com/Ga-lib/ai-meeting-workspace)
+AI meeting workspace: turns a transcript into decisions and owned tasks, each linked to the line where it was said, and answers questions with sources. Anything the transcript does not support is dropped. On 8 hand-labelled meetings: **14/15** tasks found, **0** invented, **5/5** unanswerable questions refused.
+
+`TypeScript` `React` `Hono` `Cloudflare Workers` `D1` `Workers AI` `Playwright` · [**Try the demo →**](https://afterword.xahangalib19.workers.dev)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### [📮 Dakbox](https://github.com/Ga-lib/dakbox)
 A complete SaaS product: an inbox for website forms, with teams, subscriptions, usage limits, invoices, a public API and an admin dashboard. Messages over the monthly limit are held, not lost. Tested on PostgreSQL and in a real browser in CI; payments run in test mode.
 
