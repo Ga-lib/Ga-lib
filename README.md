@@ -125,6 +125,16 @@ Compares a supplier bill with the purchase order and the delivery note, and send
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### [📮 Dakbox](https://github.com/Ga-lib/dakbox)
+A complete SaaS product: an inbox for website forms, with teams, subscriptions, usage limits, invoices, a public API and an admin dashboard. Messages over the monthly limit are held, not lost. Tested on PostgreSQL and in a real browser in CI; payments run in test mode.
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Playwright` · [**Try the demo →**](https://dakbox.onrender.com)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [🤖 Multi-Agent AI Software Engineer](https://github.com/Ga-lib/ai-software-engineer)
