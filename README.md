@@ -196,6 +196,9 @@ Private photo library you search by describing the picture. No tags or file name
 
 | Project | What it is | Stack |
 |---|---|---|
+| [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) | Customer support agent: cited answers, order and refund checks, handoff to a person | React, TypeScript, Node.js, WebSocket |
+| [Adda](https://github.com/Ga-lib/adda-ai) | Bangla and English assistant that answers from your own files with page citations | FastAPI, React, TypeScript |
+| [Dooms Spell](https://github.com/Ga-lib/dooms-spell) | Design skill for AI assistants: web, UI, posters, logos and branding | Agent skill |
 | [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
 | [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://restaurant-ordering-system-sand.vercel.app) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
 | Visa Portal · [demo](https://visa-portal-zeta.vercel.app) · *client project, private code* | Student visa applications: document checklist, PDF uploads, admin review with audit log, row-level security | Next.js, Supabase, PostgreSQL |
