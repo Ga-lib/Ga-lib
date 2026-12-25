@@ -37,7 +37,7 @@ Three connected systems on one domain, the Bangladesh Labour Act. The agent uses
 <tr>
 <td width="33%" valign="top">
 
-### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag) · [▶ live demo](https://bd-labour-law-rag.onrender.com)
+### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag) · [▶ live demo](https://my-portfolio-wakib.vercel.app/demo/bd-labour-law-rag)
 Cited answers from a 144-page Act: structure-aware chunking, hybrid BM25 + dense retrieval with RRF and reranking, citations validated in code.
 
 **0.96** answer correctness · **1.00** faithfulness · MRR **0.75 → 0.90** from chunking · **6/6** out-of-scope questions refused
@@ -77,7 +77,7 @@ Found the capacity knee at **4 users** · prefix caching: TTFT **2.7× faster**,
 ### [📡 FleetPulse](https://github.com/Ga-lib/fleetpulse)
 Multi-tenant device health and incident platform. Heartbeats and fault codes open incidents that escalate up an on-call ladder; each company sees only its own data.
 
-`Java 17` `Quarkus` `PostgreSQL` `Flyway` `JUnit 5` · [**Live demo →**](https://fleetpulse-vqne.onrender.com)
+`Java 17` `Quarkus` `PostgreSQL` `Flyway` `JUnit 5` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/fleetpulse)
 
 </td>
 <td width="50%" valign="top">
@@ -85,7 +85,7 @@ Multi-tenant device health and incident platform. Heartbeats and fault codes ope
 ### [🛡️ RiskLens](https://github.com/Ga-lib/risklens)
 Real-time transaction risk scoring: business rules plus an ML model return APPROVE / REVIEW / BLOCK with reasons in about 1 ms, with an analyst queue and append-only audit log.
 
-`Java 17` `Quarkus` `PostgreSQL` `Idempotency` `JUnit 5` · [**Live demo →**](https://risklens-67cu.onrender.com)
+`Java 17` `Quarkus` `PostgreSQL` `Idempotency` `JUnit 5` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/risklens)
 
 </td>
 </tr>
@@ -95,7 +95,7 @@ Real-time transaction risk scoring: business rules plus an ML model return APPRO
 ### [🎓 EnrollHub](https://github.com/Ga-lib/enrollhub)
 Course enrollment REST API and web app: seat limits, waitlists, prerequisites and timetable clashes, secured with Spring Security and JWT.
 
-`Spring Boot 3` `Spring Security` `JPA` `PostgreSQL` · [**Live demo →**](https://enrollhub.onrender.com)
+`Spring Boot 3` `Spring Security` `JPA` `PostgreSQL` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/enrollhub)
 
 </td>
 <td width="50%" valign="top">
@@ -120,7 +120,7 @@ Also: [**ArenaDesk**](https://github.com/Ga-lib/arenadesk), a Java Swing + MySQL
 ### [🧾 Invoice Check](https://github.com/Ga-lib/invoice-checker)
 Compares a supplier bill with the purchase order and the delivery note, and sends doubtful bills to a person. The AI only reads the papers; fixed rules make every decision. On 100 made-up test bills: **55/55** planted mistakes caught, **0** clean bills stopped, measured in CI.
 
-`Python` `FastAPI` `PostgreSQL` `React` `Gemini` `Docker` · [**Live demo →**](https://invoice-check-kutc.onrender.com)
+`Python` `FastAPI` `PostgreSQL` `React` `Gemini` `Docker` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/invoice-check)
 
 </td>
 </tr>
@@ -170,7 +170,7 @@ AI meeting workspace: turns a recording or transcript into decisions and owned t
 ### [📮 Dakbox](https://github.com/Ga-lib/dakbox)
 A complete SaaS product: an inbox for website forms, with teams, subscriptions, usage limits, invoices, phone notifications, a public API and an admin dashboard. Messages over the monthly limit are held, not lost. Tested on PostgreSQL and in a real browser in CI; payments run in test mode.
 
-`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Playwright` · [**Try the demo →**](https://dakbox.onrender.com)
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Playwright` · [**Try the demo →**](https://my-portfolio-wakib.vercel.app/demo/dakbox)
 
 </td>
 </tr>
@@ -190,7 +190,7 @@ A real-time workspace, like a small Notion and Trello in one. People edit pages 
 ### [🤖 Multi-Agent AI Software Engineer](https://github.com/Ga-lib/ai-software-engineer)
 Six specialised agents (planner, researcher, coder, reviewer, tester, documenter) turn one sentence into tested, documented code.
 
-`LangGraph` `Python` `Groq` `Docker` · [**Live demo →**](https://ai-software-engineer-le4i.onrender.com)
+`LangGraph` `Python` `Groq` `Docker` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/ai-software-engineer)
 
 </td>
 <td width="50%" valign="top">
@@ -208,7 +208,7 @@ Scores a CV against a job, suggests fixes and writes a cover letter. Pydantic-va
 ### [📚 DocuMind RAG](https://github.com/Ga-lib/Documind-RAG)
 Production-style document Q&A: chunking, embeddings, vector search and grounded answers, fully containerised on free tiers.
 
-`FastAPI` `pgvector` `PostgreSQL` `FastEmbed` `Docker` · [**Live demo →**](https://documind-rag-vled.onrender.com)
+`FastAPI` `pgvector` `PostgreSQL` `FastEmbed` `Docker` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/documind-rag)
 
 </td>
 <td width="50%" valign="top">
@@ -216,7 +216,7 @@ Production-style document Q&A: chunking, embeddings, vector search and grounded 
 ### [📄 CVGenius](https://github.com/Ga-lib/CV_Checking_Platform)
 AI résumé checker: parses CVs, scores them and finds the skills missing for a target role. Ranks many CVs at once for recruiters.
 
-`React` `Express` `Groq` · [**Live demo →**](https://cv-checking-platform.vercel.app)
+`React` `Express` `Groq` · [**Live demo →**](https://my-portfolio-wakib.vercel.app/demo/cv-genius)
 
 </td>
 </tr>
@@ -226,7 +226,7 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 ### [🛠️ CodePilot](https://github.com/Ga-lib/mini-code-agent)
 Coding agent for GitHub repositories. It reads the code, proposes edits as a diff, and opens a pull request only after a person approves.
 
-`Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Try the demo →**](https://codepilot-se23.onrender.com)
+`Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Try the demo →**](https://my-portfolio-wakib.vercel.app/demo/codepilot)
 
 </td>
 <td width="50%" valign="top">
@@ -234,7 +234,7 @@ Coding agent for GitHub repositories. It reads the code, proposes edits as a dif
 ### [🎙️ VoiceForge](https://github.com/Ga-lib/pipecat-voice-agent)
 Voice assistant in the browser. It answers in real time, and you can interrupt it while it speaks.
 
-`Python` `Pipecat` `Gemini Live` `WebSocket` `FastAPI` · [**Try the demo →**](https://voiceforge-qdk5.onrender.com)
+`Python` `Pipecat` `Gemini Live` `WebSocket` `FastAPI` · [**Try the demo →**](https://my-portfolio-wakib.vercel.app/demo/voiceforge)
 
 </td>
 </tr>
@@ -265,17 +265,17 @@ Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live
 | Project | What it is | Stack |
 |---|---|---|
 | [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) · [demo](https://supportpilot-agent.cloud.run) | Customer support agent: cited answers, order and refund checks, handoff to a person | React, TypeScript, Node.js, WebSocket |
-| [Adda](https://github.com/Ga-lib/adda-ai) | Bangla and English assistant that answers from your own files with page citations | FastAPI, React, TypeScript |
+| [Adda](https://github.com/Ga-lib/adda-ai) · [demo](https://my-portfolio-wakib.vercel.app/demo/adda) | Bangla and English assistant that answers from your own files with page citations | FastAPI, React, TypeScript |
 | [Dooms Spell](https://github.com/Ga-lib/dooms-spell) | Design skill for AI assistants: web, UI, posters, logos and branding | Agent skill |
 | [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
-| [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://restaurant-ordering-system-sand.vercel.app) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
+| [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://my-portfolio-wakib.vercel.app/demo/restaurant-ordering) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
 | Visa Portal · [demo](https://visa-portal-zeta.vercel.app) · *client project, private code* | Student visa applications: document checklist, PDF uploads, admin review with audit log, row-level security | Next.js, Supabase, PostgreSQL |
 | [Oporajito](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
 | [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
 | [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy; Flutter app front end (model not yet connected) | Python, Librosa, Flutter |
 | [Multi-Cloud Storage Bot](https://github.com/Ga-lib/Storage-System-Telegram-Bot) | Pools Google Drive and Dropbox accounts behind a Telegram bot and CLI | Python, OAuth 2.0, async |
-| [AI Data Analyst](https://github.com/Ga-lib/ai-data-analyst-platform) | Upload a CSV and six agents clean, chart and explain it, with a PDF report | FastAPI, LangGraph, React |
-| [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://bizpilot-web-mjyi.onrender.com) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, PostgreSQL |
+| [AI Data Analyst](https://github.com/Ga-lib/ai-data-analyst-platform) · [demo](https://my-portfolio-wakib.vercel.app/demo/ai-data-analyst) | Upload a CSV and six agents clean, chart and explain it, with a PDF report | FastAPI, LangGraph, React |
+| [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://my-portfolio-wakib.vercel.app/demo/bizpilot) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, PostgreSQL |
 | [Hybrid Search RAG](https://github.com/Ga-lib/hybrid-search-rag-internal-docs) | BM25 + vector search with rank fusion over internal docs, offline demo mode | Python |
 | [TravelNest](https://github.com/Ga-lib/TravelNest-flutter-app-travel-planner) | Flutter travel planner: accounts, search, saved places, settings, tested in CI | Flutter, Dart |
 | [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project) | Minimal HTTP server in C on the Winsock API | C |
