@@ -127,6 +127,36 @@ Compares a supplier bill with the purchase order and the delivery note, and send
 <tr>
 <td colspan="2" valign="top">
 
+### [🔎 Footnote](https://github.com/Ga-lib/rag-rerank-eval)
+RAG with hybrid search, reranking and a source for every sentence. Five ways of searching were measured on **42** questions. The usual cross-encoder made results worse; the chosen reranker puts the right passage first **71%** of the time, up from **45%** without reranking.
+
+`TypeScript` `Embeddings` `Reranking` `Cloudflare Workers` `Workers AI` · [**Try the demo →**](https://footnote.xahangalib19.workers.dev)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [⚖️ Quorum](https://github.com/Ga-lib/langgraph-agent-team)
+A LangGraph agent team you can break: one plans, three research in parallel, one judges. Pick one of **6** failures, from a lost agent to a server crash, and watch it retry, switch model or continue from a checkpoint. If too much is lost, it stops instead of guessing.
+
+`LangGraph` `TypeScript` `Durable Objects` `Workers AI` · [**Try the demo →**](https://quorum.xahangalib19.workers.dev)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [🧭 Wayfinder](https://github.com/Ga-lib/goal-browser-agent)
+A browser agent that works on real web pages until the goal is met. It must quote the page to finish, and a second model checks the result. **4/4** test goals met in 2 to 4 steps.
+
+`TypeScript` `Puppeteer` `Browser Run` `Workers AI` · [**Try the demo →**](https://wayfinder.xahangalib19.workers.dev)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### [🗣️ Afterword](https://github.com/Ga-lib/ai-meeting-workspace)
 AI meeting workspace: turns a recording or transcript into decisions and owned tasks, each linked to the line where it was said, and answers questions with sources. Anything the transcript does not support is dropped. On 8 hand-labelled meetings: **14/15** tasks found, **0** invented, **9/9** questions answered with the right source, **5/5** unanswerable questions refused.
 
