@@ -178,7 +178,7 @@ Scores a CV against a job, suggests fixes and writes a cover letter. Pydantic-va
 ### [📚 DocuMind RAG](https://github.com/Ga-lib/Documind-RAG)
 Production-style document Q&A: chunking, embeddings, vector search and grounded answers, fully containerised on free tiers.
 
-`FastAPI` `pgvector` `Supabase` `FastEmbed` `Docker` · [**Live demo →**](https://documind-rag-vled.onrender.com)
+`FastAPI` `pgvector` `PostgreSQL` `FastEmbed` `Docker` · [**Live demo →**](https://documind-rag-vled.onrender.com)
 
 </td>
 <td width="50%" valign="top">
@@ -245,7 +245,7 @@ Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live
 | [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy; Flutter app front end (model not yet connected) | Python, Librosa, Flutter |
 | [Multi-Cloud Storage Bot](https://github.com/Ga-lib/Storage-System-Telegram-Bot) | Pools Google Drive and Dropbox accounts behind a Telegram bot and CLI | Python, OAuth 2.0, async |
 | [AI Data Analyst](https://github.com/Ga-lib/ai-data-analyst-platform) | Upload a CSV and six agents clean, chart and explain it, with a PDF report | FastAPI, LangGraph, React |
-| [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://bizpilot-web-mjyi.onrender.com) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, Supabase |
+| [BizPilot AI](https://github.com/Ga-lib/BizPilot-AI) · [demo](https://bizpilot-web-mjyi.onrender.com) | Business dashboard from CSV data with evidence-first AI answers | Next.js, FastAPI, PostgreSQL |
 | [Hybrid Search RAG](https://github.com/Ga-lib/hybrid-search-rag-internal-docs) | BM25 + vector search with rank fusion over internal docs, offline demo mode | Python |
 | [TravelNest](https://github.com/Ga-lib/TravelNest-flutter-app-travel-planner) | Flutter travel planner: accounts, search, saved places, settings, tested in CI | Flutter, Dart |
 | [Windows Web Server](https://github.com/Ga-lib/Windows-Web-Server-Project) | Minimal HTTP server in C on the Winsock API | C |
