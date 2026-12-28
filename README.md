@@ -127,6 +127,16 @@ Compares a supplier bill with the purchase order and the delivery note, and send
 <tr>
 <td colspan="2" valign="top">
 
+### [🚦 Switchyard](https://github.com/Ga-lib/switchyard-llm-gateway)
+One address for every LLM call. If a provider fails, the next one answers, and each team stays inside its rate limit and budget. With fake providers and **30%** of the first one's calls failing, success went from **68%** to **100%**.
+
+`Python` `FastAPI` `Redis` `OpenTelemetry` `Grafana` · [**Break a provider →**](https://my-portfolio-wakib.vercel.app/demo/switchyard)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### [🔎 Footnote](https://github.com/Ga-lib/rag-rerank-eval)
 RAG with hybrid search, reranking and a source for every sentence. Five ways of searching were measured on **42** questions. The usual cross-encoder made results worse; the chosen reranker puts the right passage first **71%** of the time, up from **45%** without reranking.
 
@@ -271,6 +281,7 @@ Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live
 | [Smart Restaurant System](https://github.com/Ga-lib/restaurant-ordering-system) · [demo](https://my-portfolio-wakib.vercel.app/demo/restaurant-ordering) | Ordering platform with 5 roles, live order tracking and AI business reports | React, Django REST, Firebase, Gemini |
 | Visa Portal · [demo](https://visa-portal-zeta.vercel.app) · *client project, private code* | Student visa applications: document checklist, PDF uploads, admin review with audit log, row-level security | Next.js, Supabase, PostgreSQL |
 | [Oporajito](https://github.com/Ga-lib/oporajito) | Hyperlocal skill-sharing app for Bangladesh with OTP login and real-time chat | React, FastAPI, MongoDB, WebSockets |
+| [The Unremembered](https://github.com/Ga-lib/the-unremembered) · [play](https://ga-lib.github.io/the-unremembered/) | Mystery game in pencil where you type what to do: 5 chapters, 6 endings, works offline | TypeScript, React, Vitest |
 | [The Null Test](https://github.com/Ga-lib/the-null-test) · [play](https://ga-lib.github.io/the-null-test/) | Mystery game where the room changes when you stop watching: 5 chapters, branching endings | JavaScript, Phaser 3, Playwright |
 | [KanaMind](https://github.com/Ga-lib/kana-mind) · [demo](https://kana-mind.vercel.app) | Learn Japanese kana and kanji with mnemonics, audio and spaced repetition | React, TypeScript, Vite |
 | [Bengali Accent Classification](https://github.com/Ga-lib/CSE499-Senior-Design-Project) | Senior design: 39 district accents from speech, 85% accuracy; Flutter app front end (model not yet connected) | Python, Librosa, Flutter |
