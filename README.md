@@ -40,7 +40,7 @@ Three connected systems on one domain, the Bangladesh Labour Act. The agent uses
 ### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag) · [▶ live demo](https://my-portfolio-wakib.vercel.app/demo/bd-labour-law-rag)
 Cited answers from a 144-page Act: structure-aware chunking, hybrid BM25 + dense retrieval with RRF and reranking, citations validated in code.
 
-**0.96** answer correctness · **1.00** faithfulness · MRR **0.75 → 0.90** from chunking · **6/6** out-of-scope questions refused
+**0.955** answer correctness · **0.977** faithfulness · MRR **0.76 → 0.92** from chunking · **6/6** out-of-scope questions refused
 
 `Qdrant` `fastembed` `Groq` `FastAPI` `RAGAS-style eval`
 
@@ -148,7 +148,7 @@ RAG with hybrid search, reranking and a source for every sentence. Five ways of 
 <td colspan="2" valign="top">
 
 ### [⚖️ Quorum](https://github.com/Ga-lib/langgraph-agent-team)
-A LangGraph agent team you can break: one plans, three research in parallel, one judges. Pick one of **6** failures, from a lost agent to a server crash, and watch it retry, switch model or continue from a checkpoint. If too much is lost, it stops instead of guessing.
+A LangGraph agent team you can break: one plans, three research in parallel, one judges. Pick one of **8** failures, from a lost agent to a server crash, and watch it retry, switch model or continue from a checkpoint. If too much is lost, it stops instead of guessing.
 
 `LangGraph` `TypeScript` `Durable Objects` `Workers AI` · [**Try the demo →**](https://quorum.xahangalib19.workers.dev)
 
@@ -234,7 +234,7 @@ AI résumé checker: parses CVs, scores them and finds the skills missing for a 
 <td width="50%" valign="top">
 
 ### [🛠️ CodePilot](https://github.com/Ga-lib/mini-code-agent)
-Coding agent for GitHub repositories. It reads the code, proposes edits as a diff, and opens a pull request only after a person approves.
+Coding agent for GitHub repositories. It reads the code or a GitHub issue, proposes edits as a diff, and opens a pull request only after a person approves.
 
 `Python` `FastAPI` `Gemini` `GitHub API` `Docker` · [**Try the demo →**](https://my-portfolio-wakib.vercel.app/demo/codepilot)
 
@@ -274,7 +274,12 @@ Webhook inbox, API tester and uptime monitor for developers. Shows webhooks live
 
 | Project | What it is | Stack |
 |---|---|---|
-| [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) · [demo](https://supportpilot-agent.cloud.run) | Customer support agent: cited answers, order and refund checks, handoff to a person | React, TypeScript, Node.js, WebSocket |
+| [SeatLock](https://github.com/Ga-lib/seatlock) · [demo](https://my-portfolio-wakib.vercel.app/demo/seatlock) | Event booking with 5-minute seat holds and live updates: 100 users ask for one seat, exactly 1 gets it | React, Express, MongoDB, Socket.io |
+| [NearNest](https://github.com/Ga-lib/nearnest) · [demo](https://my-portfolio-wakib.vercel.app/demo/nearnest) | Rental search on a map of Dhaka that hides the exact address | React, Leaflet, Express, MongoDB |
+| [SQL MCP Server](https://github.com/Ga-lib/sql-mcp-server) | Lets an AI assistant read a SQLite or Postgres database without being able to change it | Python, MCP, PostgreSQL |
+| [AI SEO Assistant](https://github.com/Ga-lib/ai-seo-assistant) · [demo](https://ai-seo-assistant.xahangalib19.workers.dev) | Page audit done by code, keywords and titles suggested by AI | TypeScript, Cloudflare Workers |
+| [mini-gpt](https://github.com/Ga-lib/mini-gpt) · [demo](https://ga-lib.github.io/mini-gpt/) | Small GPT built from scratch that writes Bengali in the browser | PyTorch, JavaScript |
+| [SupportPilot](https://github.com/Ga-lib/ai-customer-support-agent) · [demo](https://supportpilot-agent.cloud.run) | Customer support agent: cited answers, refunds that wait for human approval, handoff to a person | React, TypeScript, Node.js, WebSocket |
 | [Adda](https://github.com/Ga-lib/adda-ai) · [demo](https://my-portfolio-wakib.vercel.app/demo/adda) | Bangla and English assistant that answers from your own files with page citations | FastAPI, React, TypeScript |
 | [Dooms Spell](https://github.com/Ga-lib/dooms-spell) | Design skill for AI assistants: web, UI, posters, logos and branding | Agent skill |
 | [UX QA Autopilot](https://github.com/Ga-lib/ux-qa-autopilot) | Autonomous usability, accessibility and bug-testing skill for Claude Code | Python, Playwright |
