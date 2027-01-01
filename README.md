@@ -40,7 +40,7 @@ Three connected systems on one domain, the Bangladesh Labour Act. The agent uses
 ### [⚖️ bd-labour-law-rag](https://github.com/Ga-lib/bd-labour-law-rag) · [▶ live demo](https://my-portfolio-wakib.vercel.app/demo/bd-labour-law-rag)
 Cited answers from a 144-page Act: structure-aware chunking, hybrid BM25 + dense retrieval with RRF and reranking, citations validated in code.
 
-**0.955** answer correctness · **0.977** faithfulness · MRR **0.76 → 0.92** from chunking · **6/6** out-of-scope questions refused
+**0.977** answer correctness · **1.000** faithfulness · MRR **0.76 → 0.92** from chunking · **6/6** out-of-scope questions refused
 
 `Qdrant` `fastembed` `Groq` `FastAPI` `RAGAS-style eval`
 
